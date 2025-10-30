@@ -1,0 +1,14 @@
+# --- SECRETS ---
+# Ignore the Firebase Admin SDK private key
+*.json
+
+# --- FOLDERS TO IGNORE ---
+# Ignore the IDE configuration folder
+.idea/
+
+# Ignore the images folder as requested
+images/
+
+# --- PYTHON CACHE ---
+__pycache__/
+*.pyc
